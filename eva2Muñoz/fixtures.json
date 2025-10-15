@@ -1,0 +1,158 @@
+[
+    {
+        "model": "clinica.especialidad",
+        "pk": 3,
+        "fields": {
+            "nombre": "Cardiología",
+            "descripcion": "Especialidad médica que trata las enfermedades del corazón."
+        }
+    },
+    {
+        "model": "clinica.especialidad",
+        "pk": 4,
+        "fields": {
+            "nombre": "Ginecología",
+            "descripcion": "Especialidad médica dedicada al cuidado del sistema reproductivo femenino."
+        }
+    },
+    {
+        "model": "clinica.seguro",
+        "pk": 3,
+        "fields": {
+            "nombre": "Medisalud",
+            "empresa": "Medisalud S.A."
+        }
+    },
+    {
+        "model": "clinica.seguro",
+        "pk": 4,
+        "fields": {
+            "nombre": "VidaTotal",
+            "empresa": "VidaTotal Seguros"
+        }
+    },
+    {
+        "model": "clinica.paciente",
+        "pk": 3,
+        "fields": {
+            "rut": "34567890-1",
+            "nombre": "Luis Rodríguez",
+            "fecha_nacimiento": "1988-09-30",
+            "genero": "M",
+            "telefono": "987654321",
+            "direccion": "Calle Ficticia 789",
+            "seguro": 3
+        }
+    },
+    {
+        "model": "clinica.paciente",
+        "pk": 4,
+        "fields": {
+            "rut": "45678901-2",
+            "nombre": "María López",
+            "fecha_nacimiento": "1990-05-20",
+            "genero": "F",
+            "telefono": "654321987",
+            "direccion": "Avenida Libertador 1234",
+            "seguro": 4
+        }
+    },
+    {
+        "model": "clinica.medico",
+        "pk": 3,
+        "fields": {
+            "nombre": "Dr. Raúl Pérez",
+            "especialidad": 3,
+            "telefono": "998877665",
+            "correo": "r.perez@clinica.com"
+        }
+    },
+    {
+        "model": "clinica.medico",
+        "pk": 4,
+        "fields": {
+            "nombre": "Dra. Sandra Gómez",
+            "especialidad": 4,
+            "telefono": "997766554",
+            "correo": "s.gomez@clinica.com"
+        }
+    },
+    {
+        "model": "clinica.tratamiento",
+        "pk": 3,
+        "fields": {
+            "nombre": "Tratamiento para la Colesterol",
+            "descripcion": "Tratamiento para reducir los niveles de colesterol en la sangre mediante dieta y medicamentos.",
+            "duracion_dias": 45
+        }
+    },
+    {
+        "model": "clinica.tratamiento",
+        "pk": 4,
+        "fields": {
+            "nombre": "Tratamiento para el Cáncer de Mama",
+            "descripcion": "Tratamiento especializado que incluye quimioterapia y cirugía para el tratamiento del cáncer de mama.",
+            "duracion_dias": 180
+        }
+    },
+    {
+        "model": "clinica.medicamento",
+        "pk": 3,
+        "fields": {
+            "nombre": "Atorvastatina",
+            "presentacion": "Tabletas de 20 mg",
+            "indicaciones": "Medicamento utilizado para reducir los niveles de colesterol en la sangre."
+        }
+    },
+    {
+        "model": "clinica.medicamento",
+        "pk": 4,
+        "fields": {
+            "nombre": "Tamoxifeno",
+            "presentacion": "Tabletas de 10 mg",
+            "indicaciones": "Medicamento utilizado en el tratamiento del cáncer de mama."
+        }
+    },
+    {
+        "model": "clinica.consultamedica",
+        "pk": 3,
+        "fields": {
+            "paciente": 3,
+            "medico": 3,
+            "fecha": "2025-10-15T11:00:00",
+            "motivo": "Control de colesterol",
+            "estado": "P"
+        }
+    },
+    {
+        "model": "clinica.consultamedica",
+        "pk": 4,
+        "fields": {
+            "paciente": 4,
+            "medico": 4,
+            "fecha": "2025-10-16T14:00:00",
+            "motivo": "Chequeo ginecológico",
+            "estado": "P"
+        }
+    },
+    {
+        "model": "clinica.recetamedica",
+        "pk": 3,
+        "fields": {
+            "consulta": 3,
+            "fecha_emision": "2025-10-15",
+            "observaciones": "Recetar atorvastatina para reducir el colesterol.",
+            "medicamentos": [3]
+        }
+    },
+    {
+        "model": "clinica.recetamedica",
+        "pk": 4,
+        "fields": {
+            "consulta": 4,
+            "fecha_emision": "2025-10-16",
+            "observaciones": "Iniciar tratamiento con tamoxifeno.",
+            "medicamentos": [4]
+        }
+    }
+]
